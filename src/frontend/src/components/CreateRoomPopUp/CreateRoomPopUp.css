@@ -1,0 +1,153 @@
+/* ============================= */
+/*         OVERLAY               */
+/* ============================= */
+.createroom-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 8vh;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+/* ============================= */
+/*         GLASS CARD            */
+/* ============================= */
+.createroom-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--slate-800);
+  border-radius: var(--spacing-lg);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+  transform: scale(0.70);
+  transform-origin: top center;
+}
+
+/* ============================= */
+/*           FORM                */
+/* ============================= */
+.createroom-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 22px;
+}
+
+.createroom-form label {
+  font-size: 0.9rem;
+  color: #b3b3b3;
+}
+
+/* ============================= */
+/*        COVER UPLOAD           */
+/* ============================= */
+.createroom-cover-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ============================= */
+/*        PLAYLIST SELECT        */
+/* ============================= */
+.createroom-select {
+  width: 100%;
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: var(--slate-800);
+  color: #ffffff;
+  border: 1px solid var(--slate-700);
+  border-radius: 8px;
+  appearance: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.createroom-select:hover {
+  border-color: var(--slate-600);
+  background-color: #242f41;
+}
+
+.createroom-select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* ============================= */
+/*           LABELS              */
+/* ============================= */
+.createroom-labels-container {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  max-height: 200px;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+}
+
+.createroom-labels-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: left;
+  gap: 2px;
+}
+
+/* ============================= */
+/*         FORM ACTIONS          */
+/* ============================= */
+.createroom-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.genre-selected-btn {
+  background: var(--color-indigo-600) !important;
+  color: white !important;
+  border: 1px solid rgba(51, 65, 85, 1) !important;
+  padding: 12px 24px !important;
+  border-radius: var(--spacing-md) !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 20px rgba(79, 70, 229, 0.3) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  cursor: pointer !important;
+}
+
+.genre-selected-btn:hover {
+  background: var(--color-indigo-500) !important;
+  box-shadow: 0 4px 25px rgba(79, 70, 229, 0.4) !important;
+}
+
+.genre-btn-variant {
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  padding: 12px 24px !important;
+  border-radius: var(--spacing-md) !important;
+  font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  border: 1px solid rgba(51, 65, 85, 1) !important;
+  cursor: pointer !important;
+}
+
+.genre-btn-variant:hover {
+  background: var(--color-indigo-500) !important;
+  box-shadow: 0 4px 25px rgba(51, 65, 85, 0.4) !important;
+}

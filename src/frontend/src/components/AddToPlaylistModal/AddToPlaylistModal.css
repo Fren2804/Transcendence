@@ -1,0 +1,264 @@
+/* ==================== BACKDROP ==================== */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* ==================== CONTAINER ==================== */
+.modal-container {
+  width: 90%;
+  max-width: 26.25rem;
+  /* 420px */
+  background: var(--bg-secondary);
+  border: 1px solid var(--bg-tertiary);
+  border-radius: var(--spacing-md);
+  overflow: hidden;
+  animation: modalIn 0.25s ease-out;
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(1.25rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* ==================== HEADER ==================== */
+.modal-header {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--bg-tertiary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header h2 {
+  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: 700;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  padding: var(--spacing-xs);
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+/* ==================== TRACK INFO ==================== */
+.track-info {
+  display: flex;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  background: color-mix(in srgb, var(--bg-secondary) 50%, transparent);
+  border-radius: var(--spacing-sm);
+  margin: var(--spacing-sm);
+}
+
+.track-info img {
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--spacing-xs);
+  object-fit: cover;
+}
+
+.track-info h3 {
+  color: var(--text-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+}
+
+.track-info p {
+  color: var(--text-tertiary);
+  font-size: var(--font-size-s);
+}
+
+/* ==================== CREATE SECTION ==================== */
+.create-section {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.create-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  background: color-mix(in srgb, var(--bg-secondary) 50%, transparent);
+  border: 1px solid var(--bg-tertiary);
+  border-radius: var(--spacing-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.create-btn:hover {
+  background: color-mix(in srgb, var(--bg-tertiary) 60%, transparent);
+  border-color: var(--color-indigo-600);
+}
+
+.create-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: rgba(99, 102, 241, 0.2);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: var(--spacing-xs);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.create-form input {
+  width: 100%;
+  padding: var(--spacing-sm);
+  background: var(--bg-secondary);
+  border: 1px solid var(--bg-tertiary);
+  border-radius: var(--spacing-xs);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+}
+
+.create-actions {
+  display: flex;
+  gap: var(--spacing-xs);
+  margin-top: var(--spacing-sm);
+}
+
+.btn-primary {
+  flex: 1;
+  background: var(--color-indigo-600);
+  color: var(--text-primary);
+  border: none;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--spacing-xs);
+  font-weight: 700;
+  font-family: var(--font-family);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--color-indigo-400);
+}
+
+.btn-secondary {
+  flex: 1;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: none;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--spacing-xs);
+  font-family: var(--font-family);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--slate-700);
+}
+
+/* ==================== PLAYLIST LIST ==================== */
+.playlist-list {
+  max-height: 21.875rem;
+  /* 350px */
+  overflow-y: auto;
+  padding: var(--spacing-md);
+}
+
+.playlist-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  border-radius: var(--spacing-sm);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.playlist-item:hover {
+  background: color-mix(in srgb, var(--bg-tertiary) 60%, transparent);
+}
+
+.playlist-cover {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--spacing-xs);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.playlist-info h4 {
+  color: var(--text-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+}
+
+.playlist-info p {
+  color: var(--text-tertiary);
+  font-size: var(--font-size-s);
+  display: flex;
+  align-items: center;
+}
+
+/* ==================== CHECK ICON ==================== */
+.added-check {
+  width: 1.75rem;
+  height: 1.75rem;
+  background: var(--color-indigo-600);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ==================== ERROR ==================== */
+.added-error {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  margin: var(--spacing-sm) 0;
+  border-radius: var(--spacing-xs);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  text-align: center;
+  backdrop-filter: blur(4px);
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-0.25rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

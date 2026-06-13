@@ -1,0 +1,45 @@
+1. Palette de couleurs
+
+Couleurs principales
+
+Nom	Code	Usage
+
+Cosmic Black	#0A0A0F	Fond principal, zones larges
+Deep Space Blue	#111827	Panneaux, cartes, encarts
+Nebula Purple	#7B3FE4	Éléments interactifs, accents
+Stellar Pink	#E45CFF	Hover, highlights, graphes
+Galactic White	#F5F7FA	Texte principal
+
+Couleurs secondaires
+
+Nom	Code	Usage
+
+Orbit Grey	#9CA3AF	Texte secondaire
+Aurora Cyan	#4FF0E6	Statistiques, éléments lumineux
+Supernova Orange	#FF8A3D	Notifications, alertes
+
+
+2. Typographies
+
+Titres
+
+Police : Montserrat ou Orbitron
+Style : bold, espacé, légèrement condensé
+
+Utilisation : titres de sections, playlists, artistes
+
+
+Corps de texte
+
+Police : Inter ou Roboto
+Style : regular / medium
+
+Utilisation : descriptions, labels, menus
+
+
+Chiffres & stats
+
+Police : JetBrains Mono ou Space Mono
+Style : semi-bold
+
+Utilisation : durées, graphiques, données analytiques

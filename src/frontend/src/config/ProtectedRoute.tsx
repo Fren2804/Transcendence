@@ -1,0 +1,19 @@
+import { Navigate } from "react-router-dom";
+import { useAuth } from "@/context/AuthContext";
+import { ROUTES } from "@/config/routes";
+import { useTranslation } from "react-i18next";
+
+export default function ProtectedRoute({ children }: { children: JSX.Element }) {
+  const { user, loading } = useAuth();
+  const { t } = useTranslation();
+
+  if (loading) {
+    return <div>{t('loading.message')}</div>;
+  }
+
+  if (!user) {
+    return <Navigate to={ROUTES.AUTH} replace />;
+  }
+
+  return children;
+}

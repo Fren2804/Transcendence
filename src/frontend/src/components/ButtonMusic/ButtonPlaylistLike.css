@@ -1,0 +1,46 @@
+/* Heart in liked tracks */
+
+.heartButton {
+  margin-right: 2%;
+  margin-left: auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: var(--font-size-base);
+}
+
+.heartButton--favorite {
+  color: var(--color-danger);
+}
+
+.heartButton--favorite:hover {
+  color: var(--text-muted);
+}
+
+.heartButton--favorite:hover svg {
+  fill: transparent;
+}
+
+.heartButton--remove {
+  color: var(--slate-400);
+}
+
+.heartButton--remove:hover {
+  color: var(--slate-400);
+}
+
+.heartButton--remove:hover svg {
+  fill: none;
+}
+
+/* Heart icon */
+
+.heart-icon {
+  stroke: var(--color-danger);
+  fill: none;
+}
+
+.heart-icon--liked {
+  fill: var(--color-danger);
+  stroke: var(--color-danger);
+}

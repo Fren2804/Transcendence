@@ -1,0 +1,54 @@
+.header {
+  padding-top: 2rem;;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--spacing-xl);
+}
+
+
+.creat-wrapper {
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.field-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-label {
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-xs);
+  text-transform: uppercase;
+}
+
+.header-label {
+  margin: 0.75rem;
+}
+
+.creat-card {
+  padding: var(--spacing-xl);
+  border-radius: var(--spacing-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--slate-800);
+  backdrop-filter: blur(20px);
+
+  display: flex;              /* Tout sur une ligne */
+  align-items: flex-end;
+  gap: var(--spacing-md);
+}
+
+.field-grow {
+  flex: 1;                    /* Le TextField prend toute la place */
+}
+
+.buttons-right {
+  display: flex;
+  gap: var(--spacing-xs);
+  justify-content: flex-end;  /* Les boutons restent à droite */
+}

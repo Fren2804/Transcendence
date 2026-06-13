@@ -1,0 +1,278 @@
+{
+  "home" : {
+    "navigationBar.home.label": "Home",
+    "navigationBar.discover.label": "Discover",
+    "navigationBar.friends.label": "Friends",
+    "navigationBar.yourCollection.label": "Your Collection",
+    "navigationBar.likedTracks.label": "Liked Tracks",
+    "navigationBar.musicRooms.label": "Music Rooms",
+    "navigationBar.title_1": "Navigation",
+    "navigationBar.title_2": "Library",
+    "featuredHero.title_1" : "ORBITAL",
+    "featuredHero.title_2" : "ECHOES",
+    "featuredHero.subtitle" : "Featured Artist of the Month",
+    "featuredHero.description" : "Journey through the celestial soundscapes of our latest\nimmersive album. High-fidelity recordings from the edge of the galaxy.",
+    "featuredHero.button_1.label" : "Listen Now",
+    "searchBar.placeholder" : "Search across the cosmos...",
+    "separator.title" : "Recently Explored",
+    "separator.subtitle" : "View All",
+    "topBar.guest" : "Guest"
+  },
+
+  "logIn" : {
+    "title": "Welcome Back",
+    "title.register": "Join the Galaxy",
+    "subtitle": "Enter your credentials to access your station.",
+    "subtitle.register": "Start your cosmic journey today.",
+    "tabs.login": "Log In",
+    "tabs.register": "Register",
+    "form.username.placeholder": "Username",
+    "form.email.placeholder": "Email Address",
+    "form.password.placeholder": "Password",
+    "form.submit.login": "Log In",
+    "form.submit.register": "Create Account",
+    "form.separator": "Or continue with",
+    "form.button.connect42": "Connect with 42"
+  },
+
+  "playlist": {
+    "detailPage":{
+      "title": "PLAYLIST",
+      "likedTracks": "Liked Tracks",
+      "tracks_one": "{{count}} track",
+      "tracks_other": "{{count}} tracks"
+    },
+    "collectionPage": {
+      "title": "Your Collection",
+      "subtitle": "Curate your personal sonic universe.",
+      "creatPlaylist.button.label": "Create Playlist",
+      "cancel.creatPlaylist.button.label": "Dismiss",
+      "creat.button.label": "Create",
+      "playlistName.label": "New Playlist",
+      "playlistName.placeholder": "My awesome playlist name",
+      "empty": "Your collection is empty."
+    }
+  },
+
+  "profile": {
+    "biography": "Biography",
+    "firstName": "Name not set",
+    "birthDate": "Birthdate not set",
+    "button.edit": "Edit Profile",
+    "button.logout": "Log Out",
+    "settings" : {
+      "title": "Settings",
+      "language.title": "Language",
+      "language.label": "Choose your Language",
+      "language.english.label": "English",
+      "language.french.label": "French",
+      "language.spanish.label": "Spanish",
+      "sendAnalitics.title": "Send Analytics",
+      "sendAnalitics.label_1": "Send me an email with my listening analytics for this month.",
+      "sendAnalitics.label_2": "Email sended! Check your inbox.",
+      "sendAnalitics.button.label": "Send Email",
+      "deleteHistory.title": "Delete Listening History",
+      "deleteHistory.label": "Delete all your listening history. This action is irreversible.",
+      "deleteHistory.button.label": "Delete History",
+      "deleteHistory.sendedToken": "Confirmation token sended! Check your email.",
+      "deleteHistory.confirmationErased": "Your listening history has been deleted.",
+      "deleteHistory.button.label_2": "Confirm Deletion",
+      "deleteHistory.placeholder": "Enter the confirmation token"
+    },
+    "api": {
+      "title": "Public API",
+      "comment": "This account can create API keys for the public API. Use the Swagger playground with your key:",
+      "swaggerLinkText": "Public Swagger",
+      "noKeys": "No API keys yet.",
+      "button" : {
+        "newKey": "New key",
+        "revoke": "Revoke",
+        "copy": "Copy",
+        "copy_close":"Copy and close",
+        "cancel": "Cancel"
+      },
+      "list": {
+        "createdAt": "Created at: {{date}}"
+      },
+      "modal": {
+        "created.title": "API key created",
+        "created.message": "This is the only time you will see this API key. Keep it safe.",
+        "revoke.title": "Revoke API key",
+        "revoke.message": "It will be deleted forever. If you think this key was compromised, revoke it and create a new one."
+      }
+    },
+    "edit": {
+      "title": "Edit Profile",
+      "subtitle": "Update your personal information",
+      "changeAvatar": "Change Avatar",
+      "form": {
+        "firstName.label": "First Name",
+        "lastName.label": "Last Name",
+        "birthDate.label": "Birth Date",
+        "biography.label": "Biography",
+        "username.label": "Username",
+        "username.placeholder": "Enter your username",
+        "firstName.placeholder": "Enter your first name",
+        "lastName.placeholder": "Enter your last name",
+        "birthDate.placeholder": "Enter your birth date",
+        "biography.placeholder": "Tell us about yourself...",
+        "submit": "Save",
+        "cancel": "Cancel",
+        "saving": "Saving..."
+      },
+      "errors": {
+        "usernameTaken": "This username is already taken.",
+        "generic": "Error occurred.",
+        "invalidImage": "Image invalide (JPG, PNG, GIF - max 5MB).",
+        "minLength": "The following fields must contain at least {{min}} characters: {{fields}}.",
+        "maxLength": "The following fields must contain at most {{max}} characters: {{fields}}.",
+        "invalidBirthDate.Future": "Birthdate cannot be in the future.",
+        "invalidBirthDate.TooOld": "Birthdate cannot be more than 100 years ago."
+      }
+    }
+  },
+
+  "search" : {
+    "title": "Search Results",
+    "subtitle": "for \"{{query}}\"",
+    "noResult.subtitle": "No results found",
+    "noResult.label": "We couldn't find any tracks matching \"{{query}}\" in this galaxy.",
+    "button.filters.label": "Advanced Filters"
+  },
+
+  "musicRooms": {
+    "title": "Music Rooms",
+    "subtitle": "Stream your own music",
+    "createBtn": "Create Music Room",
+    "tabs.allRooms": "All Rooms",
+    "tabs.invites": "Invites",
+    "noInvites": "No pending invites",
+    "invitedBy": "Invited by {{host}}"
+  },
+
+  "displayRooms": {
+    "joinBtn": "Join Room"
+  },
+
+  "createRoomPopUp": {
+    "inputName": "Room Name",
+    "namePlaceholder": "Enter Music Room Name...",
+    "roomCover": "Room Cover",
+    "chooseFile": "Choose a file",
+    "fileSelected": "File selected !",
+    "noFile": "No file chosen",
+    "playlistPlaceholder": "Choose a playlist...",
+    "notEnoughSongs": "(not enough songs)",
+    "labels": "Labels",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "createBtn": "Create Room",
+    "imageTooLarge": "Image too large. Maximum 500KB.",
+    "fileReadError": "Failed to read file."
+  },
+
+  "roomInterface": {
+    "backBtn": "Leave Room",
+    "hostView": "Host View",
+    "userView": "User View",
+    "closeTools": "Close Tools",
+    "hostTools": "Host Tools",
+    "changeName": "Change Room's Name",
+    "namePlaceholder": "Enter new room name...",
+    "changeCover": "Change Cover",
+    "saving": "Saving...",
+    "saveChanges": "Save changes",
+    "kickUser": "User you want to kick out",
+    "deleteRoom": "Delete the room",
+    "cannotKickYourself": "You cannot kick yourself out",
+    "userNotInRoom": "This user is not in the room",
+    "invite": "Invite someone",
+    "usernamePlaceholder": "Delete a user...",
+    "send": "Send",
+    "cannotInviteYourself": "You cannot invite yourself",
+    "alreadyMember": "This user is already a member of the room",
+    "pendingInvitation": "This user already has a pending invitation",
+    "muteUser": "Mute a user",
+    "mutedUsers": "Muted users",
+    "welcomeMessage": "Welcome to the room!",
+    "inviteSent": "Invitation sent to: {{username}}",
+    "userNotFound": "User \"{{username}}\" not found.",
+    "userMuted": "{{username}} has been muted",
+    "saveError": "File is too big",
+    "kickError": "Error while kicking out the user.",
+    "kickSent": "{{username}} has been kicked from the room.",
+    "deleteError": "Error while deleting the room.",
+    "confirmDelete": "Room has been deleted."
+  },
+
+  "roomChat": {
+    "placeholder": "Type a message...",
+    "send": "Send"
+  },
+
+  "songVotes": {
+    "voteSubtitle": "Vote for next song:",
+    "votingClosed": "Voting is closed!"
+  },
+
+  "user.error.fetch.message": "Failed to fetch user data.",
+  "loading.message": "Loading...",
+  "songs.not.found": "No songs found",
+  "error.invalid.credentials": "Invalid username or password.",
+  "error.username.in.use": "Username is already in use.",
+  "error.email.in.use": "Email is already in use.",
+  "error.occurred": "An error occurred.",
+  "error.validateTextfield.required": "All fields are required",
+  "error.validateTextfield.minLength": "Minimum {{count}} characters",
+  "error.validateTextfield.maxLength": "Maximum {{count}} characters",
+  "error.validateTextfield.email": "Invalid email",
+
+
+  "modal.AddToPlaylist.title": "Add to Playlist",
+  "modal.AddToPlaylist.empty": "No playlists yet",
+  "modal.AddToPlaylist.error": "This song is already in your playlist",
+
+  "privacy.policy.link": "Privacy Policy & Terms",
+
+  "filtredSection" :{
+    "sortBy.title": "Sort by",
+    "sortBy.label.title.ascending": "Title A-Z",
+    "sortBy.label.title.descending": "Title Z-A",
+    "sortBy.label.artist.ascending": "Artist A-Z",
+    "sortBy.label.artist.descending": "Artist Z-A",
+    "genres.title": "Genres",
+    "duration.title": "Duration (minutes)",
+    "duration.min.placeholder": "Min Duration",
+    "duration.max.placeholder": "Max Duration"
+  },
+
+  "reportMonthly": {
+    "title": "This month,",
+    "mostPlayedSong.label": "You have listened to <span>{{title}}</span> by <span>{{artist}}</span> <span>{{count}}</span> times,",
+    "totalSong.label": "Out of a total of <span>{{total}}</span> songs.",
+    "mostPlayedArtist.label": "The artist you have listened to the most is <span>{{artist}}</span> with <span>{{count}}</span> plays.",
+    "mostPlayedGenre.label": "The genre you have listened to the most is <span>{{genre}}</span> with <span>{{count}}</span> plays."
+  },
+
+    "friendsPage": {
+    "title" : "Friends",
+    "tabs.all": "All",
+    "tabs.online": "Online",
+    "tabs.pending": "Pending",
+    "search.placeholder": "Search for friends...",
+    "friendCard.labels" : {
+      "online": "Online",
+      "offline": "Offline",
+      "sent": "Outgoing",
+      "received": "Incoming"
+    },
+     "friendCard.button.accept": "Accept",
+     "cannotAddYourself": "You cannot add yourself as a friend!",
+     "userNotFound": "User does not exist",
+     "alreadyFriends": "{{username}} is already your friend!",
+     "alreadyReceived": "You have already received an invite from {{username}}!",
+     "alreadySent": "You had already sent an invite to {{username}}!",
+     "inviteSent": "Invitation sent to {{username}}!"
+  }
+}

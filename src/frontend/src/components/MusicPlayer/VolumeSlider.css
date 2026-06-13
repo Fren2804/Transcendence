@@ -1,0 +1,28 @@
+/* Volume */
+.volume {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.volume-icon {
+  background: transparent;
+  color: var(--text-tertiary);
+  transition: color 0.2s;
+  flex-shrink: 0;
+  border: none;
+  padding: 0.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.volume.group:hover .volume-icon {
+  color: var(--color-indigo-400);
+}
+
+.volume-slider {
+  width: 6rem !important;
+  height: 0.25rem !important;
+  padding: 0 !important;
+}

@@ -1,0 +1,954 @@
+[
+	{
+		"title": "Ex",
+		"duration": 211,
+		"genreId": 4,
+		"artistId": 1,
+		"songKey": "tracks/Bass/2Scratch - Ex.mp3",
+		"coverKey": "covers/songs/Bass/2Scratch.jpg"
+	},
+	{
+		"title": "Sober",
+		"duration": 267,
+		"genreId": 4,
+		"artistId": 1,
+		"songKey": "tracks/Bass/2Scratch - Sober.mp3",
+		"coverKey": "covers/songs/Bass/2Scratch.jpg"
+	},
+	{
+		"title": "Superlife",
+		"duration": 211,
+		"genreId": 4,
+		"artistId": 1,
+		"songKey": "tracks/Bass/2Scratch - Superlife.mp3",
+		"coverKey": "covers/songs/Bass/2Scratch.jpg"
+	},
+	{
+		"title": "Impulse",
+		"duration": 260,
+		"genreId": 4,
+		"artistId": 2,
+		"songKey": "tracks/Bass/Altare - Impulse.mp3",
+		"coverKey": "covers/songs/Bass/Altare.jpg"
+	},
+	{
+		"title": "Liminal",
+		"duration": 185,
+		"genreId": 4,
+		"artistId": 2,
+		"songKey": "tracks/Bass/Altare - Liminal.mp3",
+		"coverKey": "covers/songs/Bass/Altare.jpg"
+	},
+	{
+		"title": "Odium",
+		"duration": 230,
+		"genreId": 4,
+		"artistId": 3,
+		"songKey": "tracks/Bass/Lxst Century - Odium.mp3",
+		"coverKey": "covers/songs/Bass/Lxst Century.jpg"
+	},
+	{
+		"title": "Gangsta Car",
+		"duration": 274,
+		"genreId": 4,
+		"artistId": 4,
+		"songKey": "tracks/Bass/M Power - Gangsta Car.mp3",
+		"coverKey": "covers/songs/Bass/M Power.jpg"
+	},
+	{
+		"title": "Lovers",
+		"duration": 273,
+		"genreId": 4,
+		"artistId": 4,
+		"songKey": "tracks/Bass/M Power - Lovers.mp3",
+		"coverKey": "covers/songs/Bass/M Power.jpg"
+	},
+	{
+		"title": "Beneath",
+		"duration": 248,
+		"genreId": 4,
+		"artistId": 5,
+		"songKey": "tracks/Bass/Night Lovell - Beneath.mp3",
+		"coverKey": "covers/songs/Bass/Night Lovell.jpg"
+	},
+	{
+		"title": "I'm Okay",
+		"duration": 158,
+		"genreId": 4,
+		"artistId": 5,
+		"songKey": "tracks/Bass/Night Lovell - Im Okay.mp3",
+		"coverKey": "covers/songs/Bass/Night Lovell.jpg"
+	},
+	{
+		"title": "Please Don't Go",
+		"duration": 125,
+		"genreId": 4,
+		"artistId": 5,
+		"songKey": "tracks/Bass/Night Lovell - Please Dont Go.mp3",
+		"coverKey": "covers/songs/Bass/Night Lovell.jpg"
+	},
+	{
+		"title": "Brandenburg Concerto No. 3",
+		"duration": 412,
+		"genreId": 5,
+		"artistId": 6,
+		"songKey": "tracks/Classical/Bach - Brandenburg Concerto No 3.mp3",
+		"coverKey": "covers/songs/Classical/Bach.jpg"
+	},
+	{
+		"title": "Cello Suite No. 1 in G Major Prelude",
+		"duration": 147,
+		"genreId": 5,
+		"artistId": 6,
+		"songKey": "tracks/Classical/Bach - Cello Suite No 1 in G Major Prelude.mp3",
+		"coverKey": "covers/songs/Classical/Bach.jpg"
+	},
+	{
+		"title": "Moonlight Sonata",
+		"duration": 900,
+		"genreId": 5,
+		"artistId": 7,
+		"songKey": "tracks/Classical/Beethoven - Moonlight Sonata.mp3",
+		"coverKey": "covers/songs/Classical/Beethoven.jpg"
+	},
+	{
+		"title": "Ode to Joy",
+		"duration": 775,
+		"genreId": 5,
+		"artistId": 7,
+		"songKey": "tracks/Classical/Beethoven - Ode to Joy.mp3",
+		"coverKey": "covers/songs/Classical/Beethoven.jpg"
+	},
+	{
+		"title": "Symphony No. 5",
+		"duration": 425,
+		"genreId": 5,
+		"artistId": 7,
+		"songKey": "tracks/Classical/Beethoven - Symphony No 5.mp3",
+		"coverKey": "covers/songs/Classical/Beethoven.jpg"
+	},
+	{
+		"title": "Toreador Song",
+		"duration": 273,
+		"genreId": 5,
+		"artistId": 8,
+		"songKey": "tracks/Classical/Bizet - Toreador Song.mp3",
+		"coverKey": "covers/songs/Classical/Bizet.jpg"
+	},
+	{
+		"title": "Messiah",
+		"duration": 241,
+		"genreId": 5,
+		"artistId": 9,
+		"songKey": "tracks/Classical/Handel - Messiah.mp3",
+		"coverKey": "covers/songs/Classical/Handel.jpg"
+	},
+	{
+		"title": "Interstellar Main Theme",
+		"duration": 244,
+		"genreId": 5,
+		"artistId": 10,
+		"songKey": "tracks/Classical/Hans Zimmer - Interstellar Main Theme.mp3",
+		"coverKey": "covers/songs/Classical/Hans Zimmer.jpg"
+	},
+	{
+		"title": "No Time For Caution",
+		"duration": 240,
+		"genreId": 5,
+		"artistId": 10,
+		"songKey": "tracks/Classical/Hans Zimmer - No Time For Caution.mp3",
+		"coverKey": "covers/songs/Classical/Hans Zimmer.jpg"
+	},
+	{
+		"title": "Time",
+		"duration": 275,
+		"genreId": 5,
+		"artistId": 10,
+		"songKey": "tracks/Classical/Hans Zimmer - Time.mp3",
+		"coverKey": "covers/songs/Classical/Hans Zimmer.jpg"
+	},
+	{
+		"title": "Experience",
+		"duration": 384,
+		"genreId": 5,
+		"artistId": 11,
+		"songKey": "tracks/Classical/Ludovico Einaudi - Experience.mp3",
+		"coverKey": "covers/songs/Classical/Ludovico Einaudi.jpg"
+	},
+	{
+		"title": "Nuvole Bianche",
+		"duration": 400,
+		"genreId": 5,
+		"artistId": 11,
+		"songKey": "tracks/Classical/Ludovico Einaudi - Nuvole Bianche.mp3",
+		"coverKey": "covers/songs/Classical/Ludovico Einaudi.jpg"
+	},
+	{
+		"title": "Una Mattina",
+		"duration": 227,
+		"genreId": 5,
+		"artistId": 11,
+		"songKey": "tracks/Classical/Ludovico Einaudi - Una Mattina.mp3",
+		"coverKey": "covers/songs/Classical/Ludovico Einaudi.jpg"
+	},
+	{
+		"title": "Marche pour les Matelots",
+		"duration": 448,
+		"genreId": 5,
+		"artistId": 12,
+		"songKey": "tracks/Classical/Marais - Marche pour les Matelots.mp3",
+		"coverKey": "covers/songs/Classical/Marais.jpg"
+	},
+	{
+		"title": "Königin der Nacht",
+		"duration": 190,
+		"genreId": 5,
+		"artistId": 13,
+		"songKey": "tracks/Classical/Mozart - Konigin der Nacht.mp3",
+		"coverKey": "covers/songs/Classical/Mozart.jpg"
+	},
+	{
+		"title": "Requiem",
+		"duration": 533,
+		"genreId": 5,
+		"artistId": 13,
+		"songKey": "tracks/Classical/Mozart - Requiem.mp3",
+		"coverKey": "covers/songs/Classical/Mozart.jpg"
+	},
+	{
+		"title": "Fall",
+		"duration": 675,
+		"genreId": 5,
+		"artistId": 14,
+		"songKey": "tracks/Classical/Vivaldi - Fall.mp3",
+		"coverKey": "covers/songs/Classical/Vivaldi.jpg"
+	},
+	{
+		"title": "Spring",
+		"duration": 558,
+		"genreId": 5,
+		"artistId": 14,
+		"songKey": "tracks/Classical/Vivaldi - Spring.mp3",
+		"coverKey": "covers/songs/Classical/Vivaldi.jpg"
+	},
+	{
+		"title": "Summer",
+		"duration": 625,
+		"genreId": 5,
+		"artistId": 14,
+		"songKey": "tracks/Classical/Vivaldi - Summer.mp3",
+		"coverKey": "covers/songs/Classical/Vivaldi.jpg"
+	},
+	{
+		"title": "Winter",
+		"duration": 493,
+		"genreId": 5,
+		"artistId": 14,
+		"songKey": "tracks/Classical/Vivaldi - Winter.mp3",
+		"coverKey": "covers/songs/Classical/Vivaldi.jpg"
+	},
+	{
+		"title": "The Way",
+		"duration": 424,
+		"genreId": 5,
+		"artistId": 15,
+		"songKey": "tracks/Classical/Zack Hemsey - The Way.mp3",
+		"coverKey": "covers/songs/Classical/Zack Hemsey.jpg"
+	},
+	{
+		"title": "Hey Brother",
+		"duration": 258,
+		"genreId": 6,
+		"artistId": 16,
+		"songKey": "tracks/Electronic/Avicii - Hey Brother.mp3",
+		"coverKey": "covers/songs/Electronic/Avicii.jpg"
+	},
+	{
+		"title": "Wake Me Up",
+		"duration": 251,
+		"genreId": 6,
+		"artistId": 16,
+		"songKey": "tracks/Electronic/Avicii - Wake Me Up.mp3",
+		"coverKey": "covers/songs/Electronic/Avicii.jpg"
+	},
+	{
+		"title": "Harder, Better, Faster, Stronger",
+		"duration": 224,
+		"genreId": 6,
+		"artistId": 17,
+		"songKey": "tracks/Electronic/Daft Punk - Harder, Better, Faster, Stronger.mp3",
+		"coverKey": "covers/songs/Electronic/Daft Punk.jpg"
+	},
+	{
+		"title": "Ghosts 'n' Stuff",
+		"duration": 188,
+		"genreId": 6,
+		"artistId": 18,
+		"songKey": "tracks/Electronic/Deadmau5 - Ghosts 'n' Stuff.mp3",
+		"coverKey": "covers/songs/Electronic/Deadmau5.jpg"
+	},
+	{
+		"title": "Some Chords",
+		"duration": 452,
+		"genreId": 6,
+		"artistId": 18,
+		"songKey": "tracks/Electronic/Deadmau5 - Some Chords.mp3",
+		"coverKey": "covers/songs/Electronic/Deadmau5.jpg"
+	},
+	{
+		"title": "Arcade Mammoth",
+		"duration": 255,
+		"genreId": 6,
+		"artistId": 19,
+		"songKey": "tracks/Electronic/Dimitri Vegas & Like Mike - Arcade Mammoth.mp3",
+		"coverKey": "covers/songs/Electronic/Dimitri Vegas & Like Mike.jpg"
+	},
+	{
+		"title": "Tremor",
+		"duration": 198,
+		"genreId": 6,
+		"artistId": 19,
+		"songKey": "tracks/Electronic/Dimitri Vegas & Like Mike - Tremor.mp3",
+		"coverKey": "covers/songs/Electronic/Dimitri Vegas & Like Mike.jpg"
+	},
+	{
+		"title": "Animals",
+		"duration": 182,
+		"genreId": 6,
+		"artistId": 20,
+		"songKey": "tracks/Electronic/Martin Garrix - Animals.mp3",
+		"coverKey": "covers/songs/Electronic/Martin Garrix.png"
+	},
+	{
+		"title": "Helicopter",
+		"duration": 277,
+		"genreId": 6,
+		"artistId": 20,
+		"songKey": "tracks/Electronic/Martin Garrix - Helicopter.mp3",
+		"coverKey": "covers/songs/Electronic/Martin Garrix.png"
+	},
+	{
+		"title": "Monster",
+		"duration": 222,
+		"genreId": 6,
+		"artistId": 21,
+		"songKey": "tracks/Electronic/Meg & Dia - Monster.mp3",
+		"coverKey": "covers/songs/Electronic/Meg & Dia.jpg"
+	},
+	{
+		"title": "Disconnected",
+		"duration": 242,
+		"genreId": 6,
+		"artistId": 22,
+		"songKey": "tracks/Electronic/Pegboard Nerds - Disconnected.mp3",
+		"coverKey": "covers/songs/Electronic/Pegboard Nerds.jpg"
+	},
+	{
+		"title": "Emergency",
+		"duration": 253,
+		"genreId": 6,
+		"artistId": 22,
+		"songKey": "tracks/Electronic/Pegboard Nerds - Emergency.mp3",
+		"coverKey": "covers/songs/Electronic/Pegboard Nerds.jpg"
+	},
+	{
+		"title": "Bangarang",
+		"duration": 215,
+		"genreId": 6,
+		"artistId": 23,
+		"songKey": "tracks/Electronic/Skrillex - Bangarang.mp3",
+		"coverKey": "covers/songs/Electronic/Skrillex.jpg"
+	},
+	{
+		"title": "First of the Year",
+		"duration": 264,
+		"genreId": 6,
+		"artistId": 23,
+		"songKey": "tracks/Electronic/Skrillex - First of the Year.mp3",
+		"coverKey": "covers/songs/Electronic/Skrillex.jpg"
+	},
+	{
+		"title": "Can't Stop Me",
+		"duration": 231,
+		"genreId": 3,
+		"artistId": 24,
+		"songKey": "tracks/Hip-Hop/2Pac - Cant Stop Me.mp3",
+		"coverKey": "covers/songs/Hip-Hop/2Pac.jpg"
+	},
+	{
+		"title": "Till I Die",
+		"duration": 244,
+		"genreId": 3,
+		"artistId": 24,
+		"songKey": "tracks/Hip-Hop/2Pac - Till I Die.mp3",
+		"coverKey": "covers/songs/Hip-Hop/2Pac.jpg"
+	},
+	{
+		"title": "Write this down",
+		"duration": 285,
+		"genreId": 3,
+		"artistId": 24,
+		"songKey": "tracks/Hip-Hop/2Pac - Write this down.mp3",
+		"coverKey": "covers/songs/Hip-Hop/2Pac.jpg"
+	},
+	{
+		"title": "21 Questions",
+		"duration": 258,
+		"genreId": 3,
+		"artistId": 25,
+		"songKey": "tracks/Hip-Hop/50 Cent - 21 Questions.mp3",
+		"coverKey": "covers/songs/Hip-Hop/50 Cent.jpg"
+	},
+	{
+		"title": "Ayo Technology",
+		"duration": 248,
+		"genreId": 3,
+		"artistId": 25,
+		"songKey": "tracks/Hip-Hop/50 Cent - Ayo Technology.mp3",
+		"coverKey": "covers/songs/Hip-Hop/50 Cent.jpg"
+	},
+	{
+		"title": "In Da Club",
+		"duration": 248,
+		"genreId": 3,
+		"artistId": 25,
+		"songKey": "tracks/Hip-Hop/50 Cent - In Da Club.mp3",
+		"coverKey": "covers/songs/Hip-Hop/50 Cent.jpg"
+	},
+	{
+		"title": "Jordan",
+		"duration": 176,
+		"genreId": 3,
+		"artistId": 26,
+		"songKey": "tracks/Hip-Hop/Complete - Jordan.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Complete.jpg"
+	},
+	{
+		"title": "Inmortal",
+		"duration": 243,
+		"genreId": 3,
+		"artistId": 27,
+		"songKey": "tracks/Hip-Hop/Costa - Inmortal.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Costa.jpg"
+	},
+	{
+		"title": "Sin mirar atrás",
+		"duration": 272,
+		"genreId": 3,
+		"artistId": 27,
+		"songKey": "tracks/Hip-Hop/Costa - Sin mirar atras.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Costa.jpg"
+	},
+	{
+		"title": "Tres contra todo",
+		"duration": 214,
+		"genreId": 3,
+		"artistId": 27,
+		"songKey": "tracks/Hip-Hop/Costa - Tres contra todo.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Costa.jpg"
+	},
+	{
+		"title": "Truenos",
+		"duration": 204,
+		"genreId": 3,
+		"artistId": 27,
+		"songKey": "tracks/Hip-Hop/Costa - Truenos.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Costa.jpg"
+	},
+	{
+		"title": "Lose Yourself",
+		"duration": 323,
+		"genreId": 3,
+		"artistId": 28,
+		"songKey": "tracks/Hip-Hop/Eminem - Lose Yourself.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Eminem.jpg"
+	},
+	{
+		"title": "Not Afraid",
+		"duration": 257,
+		"genreId": 3,
+		"artistId": 28,
+		"songKey": "tracks/Hip-Hop/Eminem - Not Afraid.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Eminem.jpg"
+	},
+	{
+		"title": "Till I Collapse",
+		"duration": 297,
+		"genreId": 3,
+		"artistId": 28,
+		"songKey": "tracks/Hip-Hop/Eminem - Till I Collapse.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Eminem.jpg"
+	},
+	{
+		"title": "When I'm Gone",
+		"duration": 368,
+		"genreId": 3,
+		"artistId": 28,
+		"songKey": "tracks/Hip-Hop/Eminem - When Im Gone.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Eminem.jpg"
+	},
+	{
+		"title": "Caminaré",
+		"duration": 335,
+		"genreId": 3,
+		"artistId": 29,
+		"songKey": "tracks/Hip-Hop/Natos y Waor - Caminare.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Natos y Waor.jpg"
+	},
+	{
+		"title": "Cicatrices",
+		"duration": 182,
+		"genreId": 3,
+		"artistId": 29,
+		"songKey": "tracks/Hip-Hop/Natos y Waor - Cicatrices.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Natos y Waor.jpg"
+	},
+	{
+		"title": "Generación Perdida",
+		"duration": 186,
+		"genreId": 3,
+		"artistId": 29,
+		"songKey": "tracks/Hip-Hop/Natos y Waor - Generacion Perdida.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Natos y Waor.jpg"
+	},
+	{
+		"title": "All I Have",
+		"duration": 248,
+		"genreId": 3,
+		"artistId": 30,
+		"songKey": "tracks/Hip-Hop/NF - All I Have.mp3",
+		"coverKey": "covers/songs/Hip-Hop/NF.jpg"
+	},
+	{
+		"title": "The Search",
+		"duration": 291,
+		"genreId": 3,
+		"artistId": 30,
+		"songKey": "tracks/Hip-Hop/NF - The Search.mp3",
+		"coverKey": "covers/songs/Hip-Hop/NF.jpg"
+	},
+	{
+		"title": "When I Grow Up",
+		"duration": 240,
+		"genreId": 3,
+		"artistId": 30,
+		"songKey": "tracks/Hip-Hop/NF - When I Grow Up.mp3",
+		"coverKey": "covers/songs/Hip-Hop/NF.jpg"
+	},
+	{
+		"title": "Yeah!",
+		"duration": 248,
+		"genreId": 3,
+		"artistId": 31,
+		"songKey": "tracks/Hip-Hop/Usher - Yeah.mp3",
+		"coverKey": "covers/songs/Hip-Hop/Usher.jpg"
+	},
+	{
+		"title": "Let Me Down Slowly",
+		"duration": 177,
+		"genreId": 1,
+		"artistId": 32,
+		"songKey": "tracks/Pop/Alec Benjamin - Let Me Down Slowly.mp3",
+		"coverKey": "covers/songs/Pop/Alec Benjamin.jpg"
+	},
+	{
+		"title": "21 Savage feat Post Malone",
+		"duration": 207,
+		"genreId": 1,
+		"artistId": 33,
+		"songKey": "tracks/Pop/Dylan Matthew - 21 Savage feat Post Malone.mp3",
+		"coverKey": "covers/songs/Pop/Dylan Matthew.jpg"
+	},
+	{
+		"title": "E.T.",
+		"duration": 208,
+		"genreId": 1,
+		"artistId": 34,
+		"songKey": "tracks/Pop/Katy Perry - E.T.mp3",
+		"coverKey": "covers/songs/Pop/Katy Perry.jpg"
+	},
+	{
+		"title": "Firework",
+		"duration": 228,
+		"genreId": 1,
+		"artistId": 34,
+		"songKey": "tracks/Pop/Katy Perry - Firework.mp3",
+		"coverKey": "covers/songs/Pop/Katy Perry.jpg"
+	},
+	{
+		"title": "I Kissed A Girl",
+		"duration": 180,
+		"genreId": 1,
+		"artistId": 34,
+		"songKey": "tracks/Pop/Katy Perry - I Kissed A Girl.mp3",
+		"coverKey": "covers/songs/Pop/Katy Perry.jpg"
+	},
+	{
+		"title": "Judas",
+		"duration": 250,
+		"genreId": 1,
+		"artistId": 35,
+		"songKey": "tracks/Pop/Lady Gaga - Judas.mp3",
+		"coverKey": "covers/songs/Pop/Lady Gaga.jpeg"
+	},
+	{
+		"title": "Just Dance",
+		"duration": 241,
+		"genreId": 1,
+		"artistId": 35,
+		"songKey": "tracks/Pop/Lady Gaga - Just Dance.mp3",
+		"coverKey": "covers/songs/Pop/Lady Gaga.jpeg"
+	},
+	{
+		"title": "Poker Face",
+		"duration": 238,
+		"genreId": 1,
+		"artistId": 35,
+		"songKey": "tracks/Pop/Lady Gaga - Poker Face.mp3",
+		"coverKey": "covers/songs/Pop/Lady Gaga.jpeg"
+	},
+	{
+		"title": "Telephone",
+		"duration": 221,
+		"genreId": 1,
+		"artistId": 35,
+		"songKey": "tracks/Pop/Lady Gaga - Telephone.mp3",
+		"coverKey": "covers/songs/Pop/Lady Gaga.jpeg"
+	},
+	{
+		"title": "Billie Jean",
+		"duration": 295,
+		"genreId": 1,
+		"artistId": 36,
+		"songKey": "tracks/Pop/Michael Jackson - Billie Jean.mp3",
+		"coverKey": "covers/songs/Pop/Michael Jackson.jpg"
+	},
+	{
+		"title": "Smooth Criminal",
+		"duration": 257,
+		"genreId": 1,
+		"artistId": 36,
+		"songKey": "tracks/Pop/Michael Jackson - Smooth Criminal.mp3",
+		"coverKey": "covers/songs/Pop/Michael Jackson.jpg"
+	},
+	{
+		"title": "Mi Dulce y Linda Flor",
+		"duration": 146,
+		"genreId": 1,
+		"artistId": 37,
+		"songKey": "tracks/Pop/Mulan - Mi Dulce y Linda Flor.mp3",
+		"coverKey": "covers/songs/Pop/Mulan.jpg"
+	},
+	{
+		"title": "Voy a Hacer Todo un Hombre de Ti",
+		"duration": 202,
+		"genreId": 1,
+		"artistId": 37,
+		"songKey": "tracks/Pop/Mulan - Voy a Hacer Todo un Hombre de Ti.mp3",
+		"coverKey": "covers/songs/Pop/Mulan.jpg"
+	},
+	{
+		"title": "Another Day In Paradise",
+		"duration": 322,
+		"genreId": 1,
+		"artistId": 38,
+		"songKey": "tracks/Pop/Phil Collins - Another Day In Paradise.mp3",
+		"coverKey": "covers/songs/Pop/Phil Collins.jpg"
+	},
+	{
+		"title": "Hijo de Hombre",
+		"duration": 166,
+		"genreId": 1,
+		"artistId": 38,
+		"songKey": "tracks/Pop/Phil Collins - Hijo de Hombre.mp3",
+		"coverKey": "covers/songs/Pop/Phil Collins.jpg"
+	},
+	{
+		"title": "You'll Be In My Heart",
+		"duration": 256,
+		"genreId": 1,
+		"artistId": 38,
+		"songKey": "tracks/Pop/Phil Collins - Youll Be In My Heart.mp3",
+		"coverKey": "covers/songs/Pop/Phil Collins.jpg"
+	},
+	{
+		"title": "Circles",
+		"duration": 226,
+		"genreId": 1,
+		"artistId": 39,
+		"songKey": "tracks/Pop/Post Malone - Circles.mp3",
+		"coverKey": "covers/songs/Pop/Post Malone.jpg"
+	},
+	{
+		"title": "White Iverson",
+		"duration": 283,
+		"genreId": 1,
+		"artistId": 39,
+		"songKey": "tracks/Pop/Post Malone - White Iverson.mp3",
+		"coverKey": "covers/songs/Pop/Post Malone.jpg"
+	},
+	{
+		"title": "Save Your Tears",
+		"duration": 248,
+		"genreId": 1,
+		"artistId": 40,
+		"songKey": "tracks/Pop/The Weeknd - Save Your Tears.mp3",
+		"coverKey": "covers/songs/Pop/The Weeknd.jpg"
+	},
+	{
+		"title": "Starboy feat Daft Punk",
+		"duration": 273,
+		"genreId": 1,
+		"artistId": 40,
+		"songKey": "tracks/Pop/The Weeknd - Starboy feat Daft Punk.mp3",
+		"coverKey": "covers/songs/Pop/The Weeknd.jpg"
+	},
+	{
+		"title": "Another Love",
+		"duration": 247,
+		"genreId": 1,
+		"artistId": 41,
+		"songKey": "tracks/Pop/Tom Odell - Another Love.mp3",
+		"coverKey": "covers/songs/Pop/Tom Odell.jpg"
+	},
+	{
+		"title": "I Love You",
+		"duration": 277,
+		"genreId": 1,
+		"artistId": 42,
+		"songKey": "tracks/Pop/Woodkid - I Love You.mp3",
+		"coverKey": "covers/songs/Pop/Woodkid.jpg"
+	},
+	{
+		"title": "Iron",
+		"duration": 225,
+		"genreId": 1,
+		"artistId": 42,
+		"songKey": "tracks/Pop/Woodkid - Iron.mp3",
+		"coverKey": "covers/songs/Pop/Woodkid.jpg"
+	},
+	{
+		"title": "Highway to Hell",
+		"duration": 207,
+		"genreId": 2,
+		"artistId": 43,
+		"songKey": "tracks/Rock/ACDC - Highway to Hell.mp3",
+		"coverKey": "covers/songs/Rock/ACDC.jpg"
+	},
+	{
+		"title": "Thunderstruck",
+		"duration": 292,
+		"genreId": 2,
+		"artistId": 43,
+		"songKey": "tracks/Rock/ACDC - Thunderstruck.mp3",
+		"coverKey": "covers/songs/Rock/ACDC.jpg"
+	},
+	{
+		"title": "Animals",
+		"duration": 244,
+		"genreId": 2,
+		"artistId": 44,
+		"songKey": "tracks/Rock/Architects - Animals.mp3",
+		"coverKey": "covers/songs/Rock/Architects.jpg"
+	},
+	{
+		"title": "In The End",
+		"duration": 218,
+		"genreId": 2,
+		"artistId": 45,
+		"songKey": "tracks/Rock/Linkin Park - In The End.mp3",
+		"coverKey": "covers/songs/Rock/Linkin Park.jpg"
+	},
+	{
+		"title": "Numb",
+		"duration": 187,
+		"genreId": 2,
+		"artistId": 45,
+		"songKey": "tracks/Rock/Linkin Park - Numb.mp3",
+		"coverKey": "covers/songs/Rock/Linkin Park.jpg"
+	},
+	{
+		"title": "The Emptiness Machine",
+		"duration": 200,
+		"genreId": 2,
+		"artistId": 45,
+		"songKey": "tracks/Rock/Linkin Park - The Emptiness Machine.mp3",
+		"coverKey": "covers/songs/Rock/Linkin Park.jpg"
+	},
+	{
+		"title": "Smells Like Teen Spirit",
+		"duration": 278,
+		"genreId": 2,
+		"artistId": 46,
+		"songKey": "tracks/Rock/Nirvana - Smells Like Teen Spirit.mp3",
+		"coverKey": "covers/songs/Rock/Nirvana.jpg"
+	},
+	{
+		"title": "Hero",
+		"duration": 196,
+		"genreId": 2,
+		"artistId": 47,
+		"songKey": "tracks/Rock/Skillet - Hero.mp3",
+		"coverKey": "covers/songs/Rock/Skillet.jpg"
+	},
+	{
+		"title": "Monster",
+		"duration": 186,
+		"genreId": 2,
+		"artistId": 47,
+		"songKey": "tracks/Rock/Skillet - Monster.mp3",
+		"coverKey": "covers/songs/Rock/Skillet.jpg"
+	},
+	{
+		"title": "The Resistance",
+		"duration": 240,
+		"genreId": 2,
+		"artistId": 47,
+		"songKey": "tracks/Rock/Skillet - The Resistance.mp3",
+		"coverKey": "covers/songs/Rock/Skillet.jpg"
+	},
+	{
+		"title": "Courtesy Call",
+		"duration": 236,
+		"genreId": 2,
+		"artistId": 48,
+		"songKey": "tracks/Rock/Thousand Foot Krutch - Courtesy Call.mp3",
+		"coverKey": "covers/songs/Rock/Thousand Foot Krutch.jpg"
+	},
+	{
+		"title": "War of Change",
+		"duration": 221,
+		"genreId": 2,
+		"artistId": 48,
+		"songKey": "tracks/Rock/Thousand Foot Krutch - War of Change.mp3",
+		"coverKey": "covers/songs/Rock/Thousand Foot Krutch.jpg"
+	},
+		{
+		"title": "GOOBA",
+		"duration": 148,
+		"genreId": 7,
+		"artistId": 49,
+		"songKey": "tracks/Trap/6IX9INE - GOOBA.mp3",
+		"coverKey": "covers/songs/Trap/6IX9INE.jpg"
+	},
+	{
+		"title": "Amorfoda",
+		"duration": 176,
+		"genreId": 7,
+		"artistId": 50,
+		"songKey": "tracks/Trap/Bad Bunny - Amorfoda.mp3",
+		"coverKey": "covers/songs/Trap/Bad Bunny.jpg"
+	},
+	{
+		"title": "Me Llueven",
+		"duration": 232,
+		"genreId": 7,
+		"artistId": 50,
+		"songKey": "tracks/Trap/Bad Bunny - Me Llueven.mp3",
+		"coverKey": "covers/songs/Trap/Bad Bunny.jpg"
+	},
+	{
+		"title": "Soy Peor",
+		"duration": 269,
+		"genreId": 7,
+		"artistId": 50,
+		"songKey": "tracks/Trap/Bad Bunny - Soy Peor.mp3",
+		"coverKey": "covers/songs/Trap/Bad Bunny.jpg"
+	},
+	{
+		"title": "Goteo",
+		"duration": 184,
+		"genreId": 7,
+		"artistId": 51,
+		"songKey": "tracks/Trap/Duki - Goteo.mp3",
+		"coverKey": "covers/songs/Trap/Duki.jpg"
+	},
+	{
+		"title": "Sudor y Trabajo",
+		"duration": 195,
+		"genreId": 7,
+		"artistId": 51,
+		"songKey": "tracks/Trap/Duki - Sudor y trabajo.mp3",
+		"coverKey": "covers/songs/Trap/Duki.jpg"
+	},
+	{
+		"title": "TOC Psycho",
+		"duration": 191,
+		"genreId": 7,
+		"artistId": 51,
+		"songKey": "tracks/Trap/Duki - Toc Psycho.mp3",
+		"coverKey": "covers/songs/Trap/Duki.jpg"
+	},
+	{
+		"title": "Loca feat Duki Bad Bunny",
+		"duration": 321,
+		"genreId": 7,
+		"artistId": 52,
+		"songKey": "tracks/Trap/Khea - Loca feat Bad Bunny Duki.mp3",
+		"coverKey": "covers/songs/Trap/Khea.jpg"
+	},
+	{
+		"title": "I Love It feat Kanye West",
+		"duration": 130,
+		"genreId": 7,
+		"artistId": 53,
+		"songKey": "tracks/Trap/Lil Pump - I Love It feat Kanye West.mp3",
+		"coverKey": "covers/songs/Trap/Lil Pump.jpg"
+	},
+	{
+		"title": "DIOR",
+		"duration": 172,
+		"genreId": 7,
+		"artistId": 54,
+		"songKey": "tracks/Trap/Pop Smoke - DIOR.mp3",
+		"coverKey": "covers/songs/Trap/Pop Smoke.jpg"
+	},
+	{
+		"title": "Goosebumps",
+		"duration": 250,
+		"genreId": 7,
+		"artistId": 55,
+		"songKey": "tracks/Trap/Travis Scott - Goosebumps.mp3",
+		"coverKey": "covers/songs/Trap/Travis Scott.jpg"
+	},
+	{
+		"title": "HIGHEST IN THE ROOM",
+		"duration": 177,
+		"genreId": 7,
+		"artistId": 55,
+		"songKey": "tracks/Trap/Travis Scott - HIGHEST IN THE ROOM.mp3",
+		"coverKey": "covers/songs/Trap/Travis Scott.jpg"
+	},
+	{
+		"title": "MY EYES",
+		"duration": 252,
+		"genreId": 7,
+		"artistId": 55,
+		"songKey": "tracks/Trap/Travis Scott - MY EYES.mp3",
+		"coverKey": "covers/songs/Trap/Travis Scott.jpg"
+	},
+	{
+		"title": "SICKO MODE",
+		"duration": 314,
+		"genreId": 7,
+		"artistId": 55,
+		"songKey": "tracks/Trap/Travis Scott - SICKO MODE.mp3",
+		"coverKey": "covers/songs/Trap/Travis Scott.jpg"
+	},
+	{
+		"title": "Dark Knight Dummo feat Travis Scott",
+		"duration": 256,
+		"genreId": 7,
+		"artistId": 56,
+		"songKey": "tracks/Trap/Trippie Redd - Dark Knight Dummo feat Travis Scott.mp3",
+		"coverKey": "covers/songs/Trap/Trippie Redd.jpg"
+	},
+	{
+		"title": "Miss The Rage feat Playboi Carti",
+		"duration": 237,
+		"genreId": 7,
+		"artistId": 56,
+		"songKey": "tracks/Trap/Trippie Redd - Miss The Rage feat Playboi Carti.mp3",
+		"coverKey": "covers/songs/Trap/Trippie Redd.jpg"
+	}
+]

@@ -1,0 +1,96 @@
+.navigation-bar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 16rem; /* 256px */
+  height: 100vh;
+  background-color: transparent;
+  backdrop-filter: blur(12px);
+  border-right: 1px solid var(--bg-tertiary);
+  z-index: 1000;
+}
+
+.navigation-bar__container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: var(--spacing-lg) var(--spacing-lg) 0;
+  overflow: hidden;
+}
+
+.navigation-bar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+/* Titre de section (Navigation / Library) */
+.navigation-bar__title {
+  padding-left: var(--spacing-md);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: var(--font-size-s);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* Responsive */
+/* --- MOBILE --- */
+@media (max-width: 768px) {
+  .navigation-bar {
+    position: fixed;
+    bottom: 0;
+    top: auto;
+    left: 0;
+    width: 100%;
+    height: 4.375rem; /* 70px */
+    border-right: none;
+    border-top: 1px solid var(--bg-tertiary);
+    background: color-mix(in srgb, var(--slate-950) 90%, transparent);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+  }
+
+  .navigation-bar__container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+  }
+
+  .navigation-bar__nav {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: var(--spacing-md);
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .navigation-bar__nav > *:first-child {
+    display: none;
+  }
+
+  .navigation-bar__title {
+    display: none;
+  }
+
+  .nav-button__label {
+    display: none;
+  }
+
+  .navigation-bar__container > footer {
+    display: none;
+  }
+  .nav-button[id="likedTacks"] {
+    display: none;
+  }
+}

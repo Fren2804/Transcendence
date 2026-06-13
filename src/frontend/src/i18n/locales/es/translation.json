@@ -1,0 +1,277 @@
+{
+  "home" : {
+    "navigationBar.home.label": "Inicio",
+    "navigationBar.discover.label": "Descubrir",
+    "navigationBar.friends.label": "Amigos",
+    "navigationBar.yourCollection.label": "Playlist",
+    "navigationBar.likedTracks.label": "Favoritos",
+    "navigationBar.musicRooms.label": "Salas de música",
+    "navigationBar.title_1": "Navegación",
+    "navigationBar.title_2": "Biblioteca",
+    "featuredHero.title_1": "ORBITAL",
+    "featuredHero.title_2": "ECOS",
+    "featuredHero.subtitle": "Artista destacado del mes",
+    "featuredHero.description": "Viaja a través de los paisajes sonoros celestiales de nuestro último álbum inmersivo.\nGrabaciones de alta fidelidad desde el borde de la galaxia.",
+    "featuredHero.button_1.label" : "Escuchar ahora",
+    "searchBar.placeholder" : "Busca a través del cosmos...",
+    "separator.title" : "Recientemente explorado",
+    "separator.subtitle" : "Ver todo",
+    "topBar.guest" : "Invitado"
+  },
+
+  "logIn" : {
+    "title": "Bienvenido de nuevo",
+    "title.register": "Únete a la galaxia",
+    "subtitle": "Introduce tus credenciales para acceder a tu estación.",
+    "subtitle.register": "Comienza tu viaje cósmico hoy.",
+    "tabs.login": "Iniciar sesión",
+    "tabs.register": "Registrarse",
+    "form.username.placeholder": "Nombre de usuario",
+    "form.email.placeholder": "Correo electrónico",
+    "form.password.placeholder": "Contraseña",
+    "form.submit.login": "Iniciar sesión",
+    "form.submit.register": "Crear cuenta",
+    "form.separator": "O continúa con",
+    "form.button.connect42": "Conectar con 42"
+  },
+
+  "playlist": {
+    "detailPage":{
+      "title": "LISTA DE REPRODUCCIÓN",
+      "likedTracks": "Favoritos",
+      "tracks_one": "{{count}} canción",
+      "tracks_other": "{{count}} canciones"
+    },
+    "collectionPage": {
+      "title": "Tu colección",
+      "subtitle": "Personaliza tu universo sónico personal.",
+      "creatPlaylist.button.label": "Crear playlist",
+      "cancel.creatPlaylist.button.label": "Cancelar",
+      "creat.button.label": "Crear",
+      "playlistName.label": "Nueva playlist",
+      "playlistName.placeholder": "Mi increíble nombre de playlist",
+      "empty": "Tu colección está vacía."
+    }
+  },
+
+  "profile": {
+    "biography": "Biografía",
+    "firstName": "Nombre no establecido",
+    "birthDate": "Cumpleaños no establecido",
+    "button.edit": "Editar perfil",
+    "button.logout": "Cerrar sesión",
+    "settings" : {
+      "title": "Configuración",
+      "language.title": "Idioma",
+      "language.label": "Elige tu idioma",
+      "language.english.label": "Inglés",
+      "language.french.label": "Francés",
+      "language.spanish.label": "Español",
+      "sendAnalitics.title": "Enviar analíticas",
+      "sendAnalitics.label_1": "Envíame un correo electrónico con mis analíticas de escucha de este mes.",
+      "sendAnalitics.label_2": "¡Correo enviado! Revisa tu bandeja de entrada.",
+      "sendAnalitics.button.label": "Enviar correo",
+      "deleteHistory.title": "Eliminar historial de escucha",
+      "deleteHistory.label": "Eliminar todo tu historial de escucha. Esta acción es irreversible.",
+      "deleteHistory.button.label": "Eliminar historial",
+      "deleteHistory.sendedToken": "¡Token de confirmación enviado! Revisa tu correo electrónico.",
+      "deleteHistory.confirmationErased": "Tu historial de escucha ha sido eliminado.",
+      "deleteHistory.button.label_2": "Confirmar eliminación",
+      "deleteHistory.placeholder": "Introduce el token de confirmación"
+    },
+    "api": {
+      "title": "API pública",
+      "comment": "Esta cuenta puede crear claves API para la API pública. Usa el playground de Swagger con tu clave:",
+      "swaggerLinkText": "Swagger pública",
+      "noKeys": "Aún no hay claves API.",
+      "button" : {
+        "newKey": "Nueva clave",
+        "revoke": "Revocar",
+        "copy": "Copiar",
+        "copy_close":"Copiar y cerrar",
+        "cancel": "Cancelar"
+      },
+      "list": {
+        "createdAt": "Creado el: {{date}}"
+      },
+      "modal": {
+        "created.title": "Clave API creada",
+        "created.message": "Esta es la única vez que verás esta clave API. Guárdala en un lugar seguro.",
+        "revoke.title": "Revocar clave API",
+        "revoke.message": "Se eliminará para siempre. Si crees que esta clave ha sido comprometida, revócala y crea una nueva."
+      }
+    },
+    "edit": {
+      "title": "Editar perfil",
+      "subtitle": "Actualiza tu información personal",
+      "changeAvatar": "Cambiar Avatar",
+      "form": {
+        "firstName.label": "Nombre",
+        "lastName.label": "Apellido",
+        "birthDate.label": "Fecha de nacimiento",
+        "biography.label": "Biografía",
+        "username.label": "Nombre de usuario",
+        "username.placeholder": "Introduce tu nombre de usuario",
+        "firstName.placeholder": "Introduce tu nombre",
+        "lastName.placeholder": "Introduce tu apellido",
+        "birthDate.placeholder": "Introduce tu fecha de nacimiento",
+        "biography.placeholder": "Cuéntanos sobre ti...",
+        "submit": "Guardar",
+        "cancel": "Cancelar",
+        "saving": "Guardando..."
+      },
+      "errors": {
+        "usernameTaken": "Este nombre de usuario ya está en uso.",
+        "generic": "Se ha producido un error.",
+        "invalidImage": "Imagen inválida (JPG, PNG, GIF - max 5MB).",
+        "minLength": "Los siguientes campos deben contener al menos {{min}} caracteres: {{fields}}.",
+        "maxLength": "Los siguientes campos deben contener como máximo {{max}} caracteres: {{fields}}.",
+        "invalidBirthDate.Future": "La fecha de nacimiento no puede ser en el futuro.",
+        "invalidBirthDate.TooOld": "La fecha de nacimiento no puede ser de hace más de 100 años."
+      }
+    }
+  },
+
+  "search" : {
+    "title": "Resultados de la búsqueda",
+    "subtitle": "para \"{{query}}\"",
+    "noResult.subtitle": "No se han encontrado resultados",
+    "noResult.label": "No podemos encontrar música que coincida con \"{{query}}\" en esta galaxia.",
+    "button.filters.label": "Filtros avanzados"
+  },
+
+  "musicRooms": {
+  "title": "Salas de música",
+  "subtitle": "Comparte tus playlists",
+  "createBtn": "Crear sala de música",
+  "tabs.allRooms": "Todas",
+  "tabs.invites": "Invitaciones",
+  "noInvites": "No tienes invitaciones",
+  "invitedBy": "Invitación de {{host}}"
+  },
+
+  "displayRooms": {
+    "joinBtn": "Unirse"
+  },
+
+  "createRoomPopUp": {
+    "inputName": "Nombre de la sala",
+    "namePlaceholder": "Escribe el nombre de la sala...",
+    "roomCover": "Portada",
+    "chooseFile": "Elegir archivo",
+    "fileSelected": "¡Archivo seleccionado!",
+    "noFile": "Ningún archivo elegido",
+    "playlistPlaceholder": "Elige una playlist...",
+    "notEnoughSongs": "(canciones insuficientes)",
+    "labels": "Etiquetas",
+    "cancel": "Cancelar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "createBtn": "Crear sala",
+    "imageTooLarge": "Imagen demasiado grande. Máximo 500KB.",
+    "fileReadError": "Error al leer el archivo."
+  },
+
+  "roomInterface": {
+    "backBtn": "Salir de la sala",
+    "hostView": "Vista del host",
+    "userView": "Vista del usuario",
+    "closeTools": "Cerrar herramientas",
+    "hostTools": "Herramientas del host",
+    "changeName": "Cambiar nombre de la sala",
+    "namePlaceholder": "Ingresa el nuevo nombre...",
+    "changeCover": "Cambiar portada",
+    "saving": "Guardando...",
+    "saveChanges": "Guardar",
+    "kickUser": "Usuario que quieres expulsar",
+    "deleteRoom": "Borrar la sala",
+    "cannotKickYourself": "No puedes expulsarte a ti mismo",
+    "userNotInRoom": "Este usuario no está en la sala",
+    "invite": "Invitar a alguien",
+    "usernamePlaceholder": "Elimina un usuario...",
+    "send": "Enviar",
+    "cannotInviteYourself": "No te puedes invitar a ti mismo",
+    "alreadyMember": "Ya es un miembro de la sala",
+    "pendingInvitation": "Este usuario ya tiene una invitación pendiente",
+    "muteUser": "Silenciar un usuario",
+    "mutedUsers": "Usuarios silenciados",
+    "welcomeMessage": "¡Bienvenido a la sala!",
+    "inviteSent": "Invitación enviada a: {{username}}",
+    "userNotFound": "Usuario \"{{username}}\" no encontrado.",
+    "userMuted": "{{username}} ha sido silenciado",
+    "saveError": "El archivo es demasiado grande",
+    "kickError": "Error al expulsar al usuario.",
+    "kickSent": "{{username}} ha sido expulsado de la sala.",
+    "deleteError": "Error al eliminar la sala.",
+    "confirmDelete": "La sala ha sido eliminada."
+  },
+
+  "roomChat": {
+    "placeholder": "Escribe un mensaje...",
+    "send": "Enviar"
+  },
+
+  "songVotes": {
+    "voteSubtitle": "Vota por la siguiente canción:",
+    "votingClosed": "¡La votación está cerrada!"
+  },
+
+  "user.error.fetch.message": "Error al obtener los datos del usuario.",
+  "loading.message": "Cargando...",
+  "songs.not.found": "No se han encontrado canciones",
+  "error.invalid.credentials": "Nombre de usuario o contraseña inválidos.",
+  "error.username.in.use": "El nombre de usuario ya está en uso.",
+  "error.email.in.use": "El correo electrónico ya está en uso.",
+  "error.occurred": "Ocurrió un error.",
+  "error.validateTextfield.required":  "Todos los campos son obligatorios",
+  "error.validateTextfield.minLength": "Mínimo {{count}} caracteres",
+  "error.validateTextfield.maxLength": "Máximo {{count}} caracteres",
+  "error.validateTextfield.email": "Correo electrónico inválido",
+
+  "modal.AddToPlaylist.title": "Agregar a la lista de reproducción",
+  "modal.AddToPlaylist.empty": "Aún no tienes listas de reproducción",
+  "modal.AddToPlaylist.error": "Esta canción ya está en tu playlist",
+
+  "privacy.policy.link": "Política de privacidad y términos",
+
+  "filtredSection" :{
+    "sortBy.title": "Ordenar por",
+    "sortBy.label.title.ascending": "Título A-Z",
+    "sortBy.label.title.descending": "Título Z-A",
+    "sortBy.label.artist.ascending": "Artista A-Z",
+    "sortBy.label.artist.descending": "Artista Z-A",
+    "genres.title": "Géneros",
+    "duration.title": "Duración (minutos)",
+    "duration.min.placeholder": "Duración mínima",
+    "duration.max.placeholder": "Duración máxima"
+  },
+
+  "reportMonthly": {
+    "title": "Este mes,",
+    "mostPlayedSong.label": "Has escuchado <span>{{title}}</span> de <span>{{artist}}</span> <span>{{count}}</span> veces,",
+    "totalSong.label": "De un total de <span>{{total}}</span> canciones.",
+    "mostPlayedArtist.label": "El artista que más has escuchado es <span>{{artist}}</span> con <span>{{count}}</span> reproducciones.",
+    "mostPlayedGenre.label": "El género que más has escuchado es <span>{{genre}}</span> con <span>{{count}}</span> e."
+  },
+
+  "friendsPage": {
+    "title" : "Amigos",
+    "tabs.all": "Todos",
+    "tabs.online": "En línea",
+    "tabs.pending": "Pendientes",
+    "search.placeholder": "Buscar amigos...",
+    "friendCard.labels" : {
+      "online": "En línea",
+      "offline": "Desconectado",
+      "sent": "Enviado",
+      "received": "Recibido"
+    },
+     "friendCard.button.accept": "Aceptar",
+     "cannotAddYourself": "¡No puedes añadirte a ti mismo como amigo!",
+     "userNotFound": "El usuario no existe",
+     "alreadyFriends": "¡{{username}} ya es tu amigo!",
+     "alreadyReceived": "¡Ya has recibido una invitación de {{username}}!",
+     "alreadySent": "¡Ya habías enviado una invitación a {{username}}!",
+     "inviteSent": "¡Invitación enviada a {{username}}!"
+  }
+}

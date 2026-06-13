@@ -1,0 +1,103 @@
+[
+  {
+	  "id": "11111111-5555-4444-3333-555555555555",
+    "title": "Classical Essentials",
+    "bio": "Timeless classical masterpieces",
+    "userId": "11111111-1111-1111-1111-111111111111",
+    "coverKey": "/src/assets/images/playlists/Classical.jpg",
+    "fav": false
+  },
+  {
+	  "id": "33333333-1111-4444-3333-555555555555",
+    "title": "Rock Classics",
+    "bio": "The best rock songs of all time",
+    "userId": "22222222-2222-2222-2222-222222222222",
+    "coverKey": "/src/assets/images/playlists/Rock.jpg",
+    "fav": false
+  },
+  {
+	  "id": "11111111-6666-4444-3333-555555555555",
+    "title": "Pop Hits",
+    "bio": "Catchy and popular songs everyone loves",
+    "userId": "33333333-3333-3333-3333-333333333333",
+    "coverKey": "/src/assets/images/playlists/Pop.jpg",
+    "fav": false
+  },
+  {
+    "id": "11111111-1111-4444-3333-555555555555",
+    "title": "Electronic Party",
+    "bio": "Top electronic tracks with great beats",
+    "userId": "44444444-4444-4444-4444-444444444444",
+    "coverKey": "/src/assets/images/playlists/Electronic.jpg",
+    "fav": false
+  },
+  {
+	  "id": "22222222-1111-4444-3333-555555555555",
+    "title": "Hip Hop Vibes",
+    "bio": "Top hip hop tracks with great flow",
+    "userId": "55555555-5555-5555-5555-555555555555",
+    "coverKey": "/src/assets/images/playlists/HipHop.png",
+    "fav": false
+  },
+  {
+	  "id": "22222222-1111-4444-3333-666666666666",
+    "title": "Trap Bangers",
+    "bio": "High-energy trap tracks to get the party started",
+    "userId": "66666666-6666-6666-6666-666666666666",
+    "coverKey": "/src/assets/images/playlists/Trap.jpg",
+    "fav": false
+  },
+  {
+	  "id": "22222222-1111-4444-3333-777777777777",
+    "title": "Bass Boosted",
+    "bio": "High-energy bass tracks to get the party started",
+    "userId": "55555555-5555-5555-5555-555555555555",
+    "coverKey": "/src/assets/images/playlists/Bass.png",
+    "fav": false
+  },
+
+
+
+  {
+	  "id": "55555555-1111-4444-3333-555555555555",
+    "title": "malde-ch",
+    "userId": "11111111-1111-1111-1111-111111111111",
+    "coverKey": "/src/assets/images/playlists/likedtrackslogo.png",
+    "fav": true
+  },
+  {
+	  "id": "66666666-1111-4444-3333-555555555555",
+    "title": "jperez-r",
+    "userId": "22222222-2222-2222-2222-222222222222",
+    "coverKey": "/src/assets/images/playlists/likedtrackslogo.png",
+    "fav": true
+  },
+  {
+	  "id": "77777777-1111-4444-3333-555555555555",
+    "title": "irlozano",
+    "userId": "33333333-3333-3333-3333-333333333333",
+    "coverKey": "/src/assets/images/playlists/likedtrackslogo.png",
+    "fav": true
+  },
+  {
+	  "id": "88888888-1111-4444-3333-555555555555",
+    "title": "ampocchi",
+    "userId": "44444444-4444-4444-4444-444444444444",
+    "coverKey": "/src/assets/images/playlists/likedtrackslogo.png",
+    "fav": true
+  },
+  {
+	  "id": "99999999-1111-4444-3333-555555555555",
+    "title": "franmore",
+    "userId": "55555555-5555-5555-5555-555555555555",
+    "coverKey": "/src/assets/images/playlists/likedtrackslogo.png",
+    "fav": true
+  },
+  {
+	  "id": "00000000-1111-4444-3333-555555555555",
+    "title": "avatar",
+    "userId": "66666666-6666-6666-6666-666666666666",
+    "coverKey": "/src/assets/images/playlists/likedtrackslogo.png",
+    "fav": true
+  }
+]

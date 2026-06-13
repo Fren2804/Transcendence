@@ -1,0 +1,108 @@
+.privacy-page {
+  background-color: var(--bg-primary);
+  color: var(--text-tertiary);
+  font-family: var(--font-family);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  padding: 3rem 1.5rem;
+  min-height: 100vh;
+}
+
+.privacy-page__container {
+  max-width: 48.75rem;
+  margin: 0 auto;
+}
+
+.privacy-page__logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.1em;
+  margin-bottom: 2.5rem;
+  display: block;
+}
+
+.privacy-page h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+}
+
+.privacy-page h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.privacy-page h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.privacy-page h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  margin-top: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.privacy-page p {
+  margin-bottom: 0.75rem;
+  color: var(--text-tertiary);
+}
+
+.privacy-page ul {
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.privacy-page li {
+  margin-bottom: 0.4rem;
+  color: var(--text-tertiary);
+}
+
+.privacy-page strong {
+  color: var(--text-secondary);
+}
+
+.privacy-page a {
+  color: var(--color-indigo-400);
+  text-decoration: none;
+}
+
+.privacy-page a:hover {
+  color: var(--color-purple-500);
+  text-decoration: underline;
+}
+
+.privacy-page__last-updated {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+.privacy-page__back-link {
+  display: inline-block;
+  margin-top: 3rem;
+  color: var(--color-indigo-400);
+  font-size: 0.85rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+}
+
+.privacy-page__back-link:hover {
+  color: var(--color-purple-500);
+  text-decoration: underline;
+}

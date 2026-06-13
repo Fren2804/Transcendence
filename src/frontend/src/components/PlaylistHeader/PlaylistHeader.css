@@ -1,0 +1,119 @@
+.playlistHeader {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/*Compound-logo animation: */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.playlistText {
+  display: flex;
+  flex-direction: column;
+}
+
+.playlistText p {
+  color: var(--text-tertiary);
+  margin-bottom: 0.25rem;
+  margin-top: 0;
+}
+
+.playlistText h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  margin-top: 0;
+  color: var(--text-primary);
+}
+
+/*align music icon with number of tracks*/
+
+.tracks-count {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-tertiary);
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.logo-container {
+  position: relative;
+  display: inline-flex;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.playlistHeader-action {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  z-index: 2;
+}
+
+.playlist-header-play {
+  width: 3.5rem;
+  height: 3.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.9);
+  color: white;
+  box-shadow: 0 0.625rem 1.5rem rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.playlist-header-play:hover {
+  transform: scale(1.04);
+  background: rgba(31, 41, 55, 0.96);
+}
+
+.playlistLogo,
+.compoundLogo {
+  width: 12.5rem;
+  height: 12.5rem;
+  border-radius: 1.25rem;
+  overflow: hidden;
+}
+
+/*4 images logo*/
+
+.compoundLogo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.compound-image {
+  width: 100%;
+  height: 100%;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .playlistHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .playlistText {
+    margin-top: 1rem;
+    align-items: center;
+  }
+}

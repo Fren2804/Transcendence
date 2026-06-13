@@ -1,0 +1,42 @@
+[
+	{
+		"id": 1,
+		"name": "Relax"
+	},
+	{
+		"id": 2,
+		"name": "Workout"
+	},
+	{
+		"id": 3,
+		"name": "Party"
+	},
+	{
+		"id": 4,
+		"name": "Focus"
+	},
+	{
+		"id": 5,
+		"name": "Sleep"
+	},
+	{
+		"id": 6,
+		"name": "Chill"
+	},
+	{
+		"id": 7,
+		"name": "Happy"
+	},
+	{
+		"id": 8,
+		"name": "Sad"
+	},
+	{
+		"id": 9,
+		"name": "Romantic"
+	},
+	{
+		"id": 10,
+		"name": "Energetic"
+	}
+]

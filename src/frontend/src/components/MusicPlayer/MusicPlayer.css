@@ -1,0 +1,205 @@
+@keyframes slideUpIn {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.player {
+  position: fixed;
+  left: 16rem; /* 256px */
+  bottom: 0;
+  height: var(--player-height);
+  width: calc(100% - 16rem);
+  background: color-mix(in srgb, var(--slate-950) 90%, transparent);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid var(--bg-tertiary);
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
+  padding: 0 var(--spacing-lg);
+  z-index: 1100;
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  animation: slideUpIn 0.4s ease-out;
+}
+
+/* ==================== MOBILE ==================== */
+
+@media (max-width: 768px) {
+  .player {
+    left: 0;
+    width: 100%;
+    bottom: 4.375rem; /* 70px — hauteur nav mobile */
+    grid-template-columns: auto min-content auto;
+    padding: 0 var(--spacing-sm);
+    z-index: 1500;
+  }
+
+  .right {
+    display: none !important;
+  }
+
+  .left {
+    flex-shrink: 0;
+    justify-self: start;
+  }
+
+  .center {
+    flex-shrink: 0;
+    justify-self: center;
+  }
+
+  .right_all {
+    padding-right: var(--spacing-sm);
+  }
+
+  .btn-shuffle,
+  .btn-repeat {
+    display: none !important;
+  }
+
+  .volume-slider-wrapper {
+    display: none !important;
+  }
+
+  .volume-icon {
+    display: flex !important;
+  }
+
+  .track-info {
+    display: none !important;
+  }
+}
+
+/* ==================== LAYOUT ==================== */
+
+.player-section {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  position: relative;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+  justify-self: start;
+}
+
+.right_all {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+  flex-shrink: 0;
+  z-index: 5;
+  justify-self: end;
+}
+
+.right {
+  margin-left: 0;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+  width: 100%;
+  min-width: 12.5rem;
+  max-width: 25rem;
+  flex-grow: 1;
+  flex-shrink: 1;
+  z-index: 1;
+}
+
+/* ==================== TRACK COVER ==================== */
+
+.track-cover {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--spacing-xs);
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.track-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.track-hover {
+  position: absolute;
+  inset: 0;
+  background: rgba(99, 102, 241, 0.2); /* indigo glow, pas de token rgba dispo */
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.track-cover:hover .track-hover {
+  opacity: 1;
+}
+
+/* ==================== TRACK INFO ==================== */
+
+.track-info {
+  display: flex;
+  flex-direction: column;
+  max-width: 15.625rem;
+  min-width: 0;
+}
+
+.track-info h4 {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text-primary);
+}
+
+.track-info p {
+  font-size: var(--font-size-s);
+  color: var(--text-tertiary);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ==================== BUTTONS ==================== */
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+  color: var(--text-primary);
+}
+
+.icon-btn.small {
+  margin-left: 0;
+}
+
+/* ==================== CONTROLS ==================== */
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}

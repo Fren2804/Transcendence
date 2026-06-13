@@ -1,0 +1,68 @@
+[
+  {
+    "id": "11111111-1111-1111-1111-111111111111",
+	"email": "prueba1@gmail.com",
+    "username": "malde-ch",
+	"password": "12345678",
+    "firstName": "Malo",
+    "lastName": "de Chateauvieux",
+	"birthDate": "2026-01-01T10:00:00Z",
+	"bio": "Lorem ipsum dolor sit amet",
+    "avatarKey": "profiles/11111111-1111-1111-1111-111111111111/avatar.jpeg"
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222222",
+	"email": "prueba2@gmail.com",
+    "username": "jperez-r",
+	"password": "12345678",
+    "firstName": "Jose",
+    "lastName": "Rabasot Perez",
+	"birthDate": "2026-01-01T10:00:00Z",
+	"bio": "Lorem ipsum dolor sit amet",
+    "avatarKey": "profiles/22222222-2222-2222-2222-222222222222/avatar.jpg"
+  },
+  {
+    "id": "33333333-3333-3333-3333-333333333333",
+	"email": "prueba3@gmail.com",
+    "username": "irlozano",
+	"password": "12345678",
+    "firstName": "Iris",
+    "lastName": "Lozano Carvajal",
+	"birthDate": "2026-01-01T10:00:00Z",
+	"bio": "Lorem ipsum dolor sit amet",
+    "avatarKey": "profiles/33333333-3333-3333-3333-333333333333/avatar.jpg"
+  },
+  {
+    "id": "44444444-4444-4444-4444-444444444444",
+	"email": "prueba4@gmail.com",
+    "username": "ampocchi",
+	"password": "12345678",
+    "firstName": "Amelie",
+    "lastName": "Pocchiolo Mairata",
+	"birthDate": "2026-01-01T10:00:00Z",
+	"bio": "Lorem ipsum dolor sit amet",
+    "avatarKey": "profiles/44444444-4444-4444-4444-444444444444/avatar.jpg"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555555555",
+	"email": "prueba5@gmail.com",
+    "username": "franmore",
+    "password": "12345678",
+    "firstName": "Francisco",
+    "lastName": "Moreno De La Cruz",
+	"birthDate": "2026-01-01T10:00:00Z",
+	"bio": "Lorem ipsum dolor sit amet",
+    "avatarKey": "profiles/55555555-5555-5555-5555-555555555555/avatar.jpg"
+  },
+  {
+    "id": "66666666-6666-6666-6666-666666666666",
+	"email": "prueba6@gmail.com",
+    "username": "avatar",
+    "password": "12345678",
+    "firstName": "avatar",
+    "lastName": "avatar",
+	"birthDate": "2026-01-01T10:00:00Z",
+	"bio": "Lorem ipsum dolor sit amet",
+    "avatarKey": "profiles/66666666-6666-6666-6666-666666666666/avatar.webp"
+  }
+]

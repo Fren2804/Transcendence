@@ -1,0 +1,295 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Artist {
+  id    Int @id @default(autoincrement())
+  name  String
+
+  songs Song[]
+}
+
+model MusicGenre {
+  id    Int @id @default(autoincrement())
+  name  String
+
+  songs Song[]
+}
+
+model Song {
+  id        Int @id @default(autoincrement())
+  title     String
+  artistId  Int
+  genreId   Int
+  duration  Int
+  songKey   String
+  coverKey  String?
+  createdAt DateTime @default(now())
+
+  artist      Artist @relation(fields: [artistId], references: [id], onDelete: Cascade)
+  musicGenre  MusicGenre @relation(fields: [genreId], references: [id])
+
+  playlists   PlaylistSong[]
+  historials   HistorialSong[]
+  channels    Channel[]
+}
+
+model User {
+  id                 String        @id @default(uuid())
+  email              String        @unique
+  username           String        @unique
+  password           String?
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+
+  firstName          String?
+  lastName           String?
+  birthDate          DateTime?
+  bio                String?
+  avatarKey          String?
+
+  //OAuthKey
+  oauthAccounts OAuthAccount[]
+  apiKeys ApiKey[]
+
+  playlistUser       Playlist[]
+
+  invitesSent     Invitation[] @relation("UserInvitesSent")
+  invitesReceived Invitation[] @relation("UserInvitesReceived")
+
+  friendships1 Friendship[] @relation("UserFriendships1")
+  friendships2 Friendship[] @relation("UserFriendships2")
+
+  historial        Historial?
+  joinedChannels   UserChannel[]
+  deleteRequests   DeleteRequest[]
+
+  settings         Settings[]
+}
+
+model Settings {
+  userId              String   @id @unique
+  theme               String   @default("light")
+  language            String   @default("en")
+  pushNotifications   Boolean
+  emailNotifications  Boolean
+
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+}
+
+model Playlist {
+  id          String @id @default(uuid())
+  userId      String
+  title       String
+  bio         String?
+  coverKey    String?
+  createdAt   DateTime @default(now())
+  fav         Boolean
+
+  songs        PlaylistSong[]
+  channels     Channel[]
+
+  user        User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+}
+
+model PlaylistSong {
+  playlistId  String
+  songId      Int
+  addedAt     DateTime @default(now())
+
+  playlist    Playlist @relation(fields: [playlistId], references: [id], onDelete: Cascade)
+  song        Song @relation(fields: [songId], references: [id], onDelete: Cascade)
+
+  @@id([playlistId, songId])
+}
+
+model ApiKey {
+  id        String   @id @default(uuid())
+  userId    String
+  name      String   @default("Unnamed Key")
+  hashedKey String   @unique
+  prefix    String   @unique
+  createdAt DateTime @default(now())
+  revokedAt DateTime?
+  lastUsedAt DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([prefix])
+}
+
+model OAuthAccount {
+  id                 String   @id @default(uuid())
+  userId             String
+  provider           String
+  providerAccountId  String
+  accessToken        String?
+  refreshToken       String?
+  expiresAt          DateTime?
+  tokenType          String?
+  scope              String?
+  idToken            String?
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@unique([userId, provider])
+  @@index([userId])
+}
+
+model Historial {
+  id       String   @id @default(uuid())
+  userId   String   @unique
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  entries  HistorialSong[]
+}
+
+model HistorialSong {
+  id          Int      @id @default(autoincrement())
+  historialId String
+  songId      Int?
+  playedAt    DateTime @default(now())
+
+  historial   Historial  @relation(fields: [historialId], references: [id], onDelete: Cascade)
+  song        Song?    @relation(fields: [songId], references: [id], onDelete: SetNull)
+
+}
+
+model TypesInvitation {
+  id          Int @id @default(autoincrement())
+  type        String
+
+  Invitations Invitation[]
+}
+
+//Se permite canales y todo, son invitaciones en general, si pasa a solo invitaciones de amigos, esto se puede combinar con tipo de invitacion
+//Pendiente, aceptada o rechazada
+model Invitation {
+  id                Int @id @default(autoincrement())
+  typeId            Int
+  userIdInviter     String
+  userIdInvitee     String
+  channelId         String?
+  information       String?
+  createdAt         DateTime @default(now())
+
+  typeInvitation    TypesInvitation @relation(fields: [typeId], references: [id])
+  userInviter       User @relation("UserInvitesSent", fields: [userIdInviter], references: [id], onDelete: Cascade)
+  userInvitee       User @relation("UserInvitesReceived", fields: [userIdInvitee], references: [id], onDelete: Cascade)
+  channelName       Channel? @relation(fields: [channelId], references: [id], onDelete: Cascade)
+
+  @@unique([typeId, userIdInviter, userIdInvitee, channelId])
+}
+
+//Si se acepta, tiene que añadirse dos, uno 1-2 y otro 2-1
+model Friendship {
+  id        Int    @id @default(autoincrement())
+  user1Id   String
+  user2Id   String
+  createdAt DateTime @default(now())
+
+  user1     User @relation("UserFriendships1", fields: [user1Id], references: [id], onDelete: Cascade)
+  user2     User @relation("UserFriendships2", fields: [user2Id], references: [id], onDelete: Cascade)
+
+  @@unique([user1Id, user2Id])
+}
+
+model TagsChannel {
+  id              Int @id @default(autoincrement())
+  name            String @unique
+
+  channelsAsTag1  Channel[] @relation("ChannelTag1")
+  channelsAsTag2  Channel[] @relation("ChannelTag2")
+  channelsAsTag3  Channel[] @relation("ChannelTag3")
+}
+
+model Channel {
+  id              String @id @default(uuid())
+  title           String
+  coverKey        String?
+  playingSongId   Int?
+  tag1            Int?
+  tag2            Int?
+  tag3            Int?
+  listeningUsers  Int @default(0)
+  playlistId      String
+
+  playingSong     Song? @relation(fields: [playingSongId], references: [id], onDelete: Cascade)
+
+  firstTag        TagsChannel? @relation("ChannelTag1", fields: [tag1], references: [id], onDelete: SetNull)
+  secondTag       TagsChannel? @relation("ChannelTag2", fields: [tag2], references: [id], onDelete: SetNull)
+  thirdTag        TagsChannel? @relation("ChannelTag3", fields: [tag3], references: [id], onDelete: SetNull)
+
+  playlist        Playlist @relation(fields: [playlistId], references: [id], onDelete: Cascade)
+
+  connectedUsers  UserChannel[]
+  invitations     Invitation[]
+}
+
+model RolesUserChannel {
+  id          Int @id @default(autoincrement())
+  name        String @unique
+
+  userChannels UserChannel[]
+}
+
+model UserChannel {
+  channelId       String
+  userId          String
+  roleId          Int
+
+  channel         Channel @relation(fields: [channelId], references: [id], onDelete: Cascade)
+  user            User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  roleUserChannel RolesUserChannel @relation(fields: [roleId], references: [id])
+
+  @@id([channelId, userId])
+}
+
+model DeleteRequest {
+  id        String   @id @default(uuid())
+  userId    String   @unique
+  ping      String   
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+/*model Provider {
+  idProvide Int @default(autoincrement())
+  name      String
+
+  Auths OAuthIdentify[]
+}
+
+model OAuthIdentify {
+  AuthId  //Tipo dato
+  idProvide INT
+
+  provides  Provider @relation(fields: [idProvide], references: [idProvide], onDelete: Cascade)
+
+}*/
+
+/*model Historial {
+  userId    String
+  songId    Int
+  count     Int @default(0)
+  lastTime  DateTime @default(now())
+
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  song      Song @relation(fields: [songId], references: [id], onDelete: Cascade)
+
+  @@id([userId, songId])
+}*/

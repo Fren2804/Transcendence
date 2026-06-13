@@ -1,0 +1,21 @@
+/* Progress bar */
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 23.75rem;
+  flex-shrink: 0;     /* ne rétrécit jamais */
+}
+
+.time {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  font-family: monospace;
+  white-space: nowrap;
+}
+
+.progress-slider {
+  flex: 1;
+  padding: 0 !important;
+}

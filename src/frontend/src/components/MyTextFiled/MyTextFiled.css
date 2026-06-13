@@ -1,0 +1,50 @@
+/* Conteneur principal du TextField */
+.auth-textfield .MuiOutlinedInput-root {
+  background: var(--slate-900);
+  border-radius: 0.75rem;
+  color: var(--text-primary);
+}
+
+/* Bordures */
+.auth-textfield .MuiOutlinedInput-root fieldset {
+  border-color: var(--slate-800);
+}
+
+.auth-textfield .MuiOutlinedInput-root:hover fieldset {
+  border-color: var(--slate-700);
+}
+
+.auth-textfield .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: var(--color-indigo-600);
+}
+
+/* Texte de l'input */
+.auth-textfield .MuiInputBase-input {
+  color: var(--text-primary);
+}
+
+.auth-textfield .MuiInputBase-input::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+.auth-textfield .MuiInputBase-input:-webkit-autofill,
+.auth-textfield .MuiInputBase-input:-webkit-autofill:hover,
+.auth-textfield .MuiInputBase-input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--text-primary);
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Label */
+.auth-textfield .MuiInputLabel-root {
+  color: var(--text-muted);
+}
+
+.auth-textfield .MuiInputLabel-root.Mui-focused {
+  color: var(--text-muted);
+}
+
+/* Icônes */
+.auth-textfield .MuiInputAdornment-root svg {
+  color: var(--text-muted);
+}

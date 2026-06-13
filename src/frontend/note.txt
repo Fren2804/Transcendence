@@ -1,0 +1,52 @@
+npm create vite@latest
+npm run dev
+
+
+plugin :
+
+vite // Bundler ultra rapide
+@vitejs/plugin-react // Support JSX + Fast Refresh
+
+react / react-dom
+react-router-dom // navigation entre pages
+
+i18next // langues
+react-i18next // langue pour react
+i18next-browser-languagedetector // save the langue in memorie
+
+prettier // foormatter le codee de facon normative
+eslint version 9 //
+
+UIMaterial
+npm install @mui/material @emotion/react @emotion/styled
+
+ReactBit //components styled
+
+Motion
+npm install motion // Library for animation
+
+🌟 1. Lighthouse (intégré dans Chrome) — le test le plus simple
+C’est l’outil le plus utilisé au monde pour tester l’accessibilité.
+
+Comment l’utiliser :
+Ouvre ton site dans Chrome
+
+Fais F12 pour ouvrir les DevTools
+
+Va dans l’onglet Lighthouse
+
+Coche Accessibility
+
+Clique sur Generate report
+
+Tu obtiens :
+
+un score sur 100
+
+les erreurs
+
+les recommandations
+
+les éléments à corriger
+
+C’est parfait pour commencer.

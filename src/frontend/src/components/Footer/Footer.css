@@ -1,0 +1,54 @@
+.app-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  flex-shrink: 0;
+  text-align: center;
+  position: relative;
+  margin-left: calc(-1 * var(--spacing-lg));
+  margin-right: calc(-1 * var(--spacing-lg));
+  padding-left: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  font-size: var(--font-size-s);
+  color: var(--text-secondary, #888);
+}
+
+.app-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: var(--spacing-md);
+  right: var(--spacing-md);
+  height: 0.0625rem;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.app-layout--with-player .app-footer {
+  height: var(--player-height);
+}
+
+.app-layout--with-player .app-footer::before {
+  background: var(--bg-tertiary);
+}
+
+.app-layout:not(.app-layout--with-player) .app-footer {
+  padding-top: var(--spacing-md);
+}
+
+.app-footer a {
+  color: var(--text-secondary, #888);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.app-footer a:hover {
+  color: var(--text-primary, #fff);
+}
+
+@media (max-width: 48rem) {
+  .app-footer {
+    display: none;
+  }
+}

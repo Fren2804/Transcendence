@@ -1,0 +1,23 @@
+.stat-card {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(51, 65, 85, 0.5);
+  padding: var(--spacing-lg);
+  border-radius: var(--spacing-md);
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.stat-card .label {
+  display: block;
+  font-size: var(--font-size-s);
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  font-weight: 700;
+}
+
+.stat-card .value {
+  font-size: var(--font-size-xl);
+  font-weight: 900;
+  color: var(--text-primary);
+}

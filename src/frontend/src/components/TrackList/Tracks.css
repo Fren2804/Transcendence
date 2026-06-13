@@ -1,0 +1,97 @@
+/* ===========================
+   TRACK ROW + HOVER STATES
+   =========================== */
+
+.TrackRow {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  align-items: center;
+  border-radius: 0.5rem;
+  padding-left: 0.3rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.TrackRow:hover {
+  background-color: #1f1c5b;
+}
+
+.TrackRow.is-selected {
+  background-color: #332e98;
+}
+
+.TrackRow.is-removing {
+  opacity: 0;
+  transform: translateX(2.5rem);
+}
+
+/* ===========================
+   PLAY ICON OVERLAY
+   =========================== */
+
+.play-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3.75rem;
+  height: 3.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 0.5rem;
+  font-size: 1.25rem;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.TrackRow:hover .play-overlay {
+  opacity: 1;
+}
+
+/* ===========================
+   TRACK IMAGE
+   =========================== */
+
+.track-image-container {
+  position: relative;
+  width: 3.75rem;
+  height: 3.75rem;
+}
+
+.track-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+/* ===========================
+   TEXT: TITLE + DURATION
+   =========================== */
+
+.track-title {
+  font-weight: bold;
+}
+
+.track-duration {
+  font-size: 0.9rem;
+  color: #8e8c8c;
+}
+
+/* ===========================
+   ICON BUTTONS
+   =========================== */
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+  color: white;
+}

@@ -1,0 +1,8 @@
+.perfil-card {
+  padding: var(--spacing-xl);
+  border-radius: var(--spacing-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--slate-800);
+  backdrop-filter: blur(1.25rem);
+  box-shadow: 0 0.5rem 1.5625rem rgba(0,0,0,0.25);
+}

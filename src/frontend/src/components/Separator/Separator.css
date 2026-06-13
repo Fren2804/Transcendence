@@ -1,0 +1,30 @@
+.title {
+    margin: 40px 0;
+    text-align: left;
+}
+
+.separator {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.separator__title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #e2e8f0;
+}
+
+.separator__link {
+    font-size: 0.875rem;
+    color: #6366f1;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.separator__link:hover {
+    color: #a5b4fc;
+    text-decoration: underline;
+}

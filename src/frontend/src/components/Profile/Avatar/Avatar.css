@@ -1,0 +1,73 @@
+.avatar-wrapper {
+  border-radius: 50%;
+  overflow: hidden;
+  border: 0.25rem solid var(--slate-800);
+  position: relative;
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.avatar-wrapper.editable {
+  cursor: pointer;
+}
+
+.avatar-wrapper.editable:hover .avatar-img {
+  opacity: 0.5;
+}
+
+.avatar-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.avatar-wrapper.editable:hover .avatar-overlay {
+  opacity: 1;
+}
+
+.avatar-icon {
+  font-size: 2rem;
+  color: white;
+}
+
+.avatar-root {
+  position: relative;
+  flex-shrink: 0;
+  aspect-ratio: 1 / 1;
+}
+
+.avatar-wrapper {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 0.25rem solid var(--slate-800);
+  transition: border-color 0.25s ease;
+}
+
+.avatar-wrapper--online {
+  border-color: #22c55e;
+}
+
+.avatar-wrapper--offline {
+  border-color: #64748b;
+}
+
+.avatar-wrapper--sent {
+  border-color: #a855f7;
+}
+
+.avatar-wrapper--received {
+  border-color: #3b82f6;
+}

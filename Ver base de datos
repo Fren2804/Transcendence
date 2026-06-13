@@ -1,0 +1,11 @@
+#Entramos al docker
+docker exec -it trans_db sh
+
+#Nos metemos dentro de la base de datos
+psql -U postgres -d transcendence_db
+
+#Vemos tablas
+\dt
+
+#Seleccionamos tabla
+SELECT * FROM "User";

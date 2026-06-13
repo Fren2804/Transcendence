@@ -1,0 +1,81 @@
+/* Container */
+
+.edit-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Title */
+.edit-title {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Card */
+.edit-card {
+  padding: var(--spacing-xl);
+  border-radius: var(--spacing-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--slate-800);
+  backdrop-filter: blur(20px);
+}
+
+/* Avatar Section */
+.avatar-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.avatar-change-btn {
+  margin-top: var(--spacing-sm);
+  color: var(--color-indigo-400);
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.avatar-change-btn:hover {
+  color: var(--color-indigo-300);
+}
+
+/* Two-column layout */
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-lg);
+}
+
+/* Field blocks */
+.field-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-label {
+  color: var(--text-tertiary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-xs);
+  text-transform: uppercase;
+}
+
+/* Error */
+.error-text {
+  color: #ff4d4d;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Bottom actions */
+.accept-buttons-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}

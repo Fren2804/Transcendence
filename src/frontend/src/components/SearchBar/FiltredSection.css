@@ -1,0 +1,48 @@
+.edit-card {
+  padding: var(--spacing-xl);
+  border-radius: var(--spacing-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--slate-800);
+  backdrop-filter: blur(1.25rem);
+  box-shadow: 0 0.5rem 1.5625rem rgba(0,0,0,0.25);
+}
+
+.buttons-container {
+  display: flex;
+  gap: 0.625rem;
+  padding: 0.9375rem;
+}
+
+.active {
+  background-color: #333;
+  color: white;
+}
+
+.duration-inputs {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.9375rem;
+}
+
+.duration-inputs > * {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .buttons-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0.5rem;
+  }
+
+  .buttons-container > * {
+    flex: 1 1 calc(50% - 0.5rem);
+    min-width: 120px;
+  }
+
+  .edit-card {
+    padding: var(--spacing-lg);
+  }
+}
